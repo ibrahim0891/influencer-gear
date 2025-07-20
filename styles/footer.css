@@ -1,0 +1,43 @@
+footer {
+    background-color: #0a0826;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+
+    .footer-container {
+        text-align: center;
+
+        .footer-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 14px;
+            font-weight: bold;
+            padding: 4px;
+        }
+        div {
+            display: flex;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+    }
+}
+
+
+@media only screen and (min-width: 600px) and (max-width: 900px) {
+    /* Tablet styles go here */
+}
+
+/* Phones (portrait and smaller, less than 600px) */
+@media only screen and (max-width: 599px) {
+    footer{
+        padding: 20px 0; 
+    }
+}

@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins";
+}
+
+:root {
+    --primary-color: #e02c6d;
+    --text-color: #3a3a3a;
+}
+
+header,
+main,
+footer .footer-container {
+    max-width: 1140px;
+    margin: auto; 
+    padding: 0 3rem;
+}
+
+.btn-primary {
+    padding: 10px 1.5rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: 0;
+}
+
+section {
+    margin: 100px 0;
+}
+
+p.banner-description,
+.paragraph {
+    margin: 1rem 0;
+    color: var(--text-color);
+}
+
+@media only screen and (min-width: 600px) and (max-width: 900px) {
+   header,
+    main,
+    footer .footer-container {
+        padding: 2rem;
+    }
+    
+    section{
+        margin: 0px 0 
+    }
+}
+
+/* Phones (portrait and smaller, less than 600px) */
+@media only screen and (max-width: 599px) {
+    header,
+    main,
+    footer .footer-container {
+        padding: 1.5rem;
+    }
+    
+    section{
+        margin: 0px 0 
+    }
+}
