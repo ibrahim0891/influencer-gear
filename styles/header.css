@@ -1,0 +1,96 @@
+header {
+    section.top-bar {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        margin: 2rem 0;
+
+        .hambarger-menu {
+            display: none;
+        }
+        h1 {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 2.125rem;
+
+            ul {
+                display: flex;
+                gap: 2.125rem;
+                list-style-type: none;
+
+                li {
+                    color: var(--text-color);
+
+                    a {
+                        text-decoration: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+section.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+
+    h1.banner-title {
+        font-size: 3.5rem;
+        font-weight: bold;
+    }
+
+    div.banner-image {
+        background-image: url("../images/Circle\ design.svg");
+        background-repeat: no-repeat;
+    }
+}
+
+@media only screen and (min-width: 600px) and (max-width: 900px), 
+       only screen and (max-width: 599px) {
+    header {
+        margin-top: 0rem;
+
+        section.top-bar {
+            margin: 0;
+            margin-bottom: 2rem;
+
+            .hambarger-menu {
+                display: block;
+            }
+
+            h1 {
+                font-size: 1.25rem;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+    }
+    section.banner {
+        flex-direction: column-reverse;
+        text-align: center;
+
+        h1.banner-title {
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        div.banner-image {
+            padding: 2.75rem;
+            background-size: contain;
+            background-position: center;
+
+            img {
+                width: 80%;
+            }
+        }
+    }
+}
